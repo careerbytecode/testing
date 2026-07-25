@@ -1,0 +1,16 @@
+{
+  // Relaxed rules — CBC READMEs are marketing + technical hybrids
+  // and use rich formatting. Only catch real issues.
+  "default": true,
+  "MD013": false,   // line length: no
+  "MD033": false,   // inline HTML: yes (we use <p align="center">)
+  "MD041": false,   // first line H1: no (we open with a centered image)
+  "MD024": {        // duplicate headings: allow siblings
+    "siblings_only": true
+  },
+  "MD029": false,   // ordered list prefix: relax
+  "MD036": false,   // emphasis used as heading: relax (blockquote taglines)
+  "MD007": false,   // unordered list indent: relax
+  "MD022": false,   // headings surrounded by blank lines: relax
+  "MD032": false    // lists surrounded by blank lines: relax
+}

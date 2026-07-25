@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📲 WhatsApp Community
+    url: https://chat.whatsapp.com/HMb4qiixPFq19QJJHXwcxz
+    about: Fastest way to get help — someone usually replies within an hour.
+  - name: 🌐 CareerByteCode Community
+    url: https://www.careerbytecode.in/community/
+    about: Join our global tech community — 2.4M+ professionals across 105+ countries.
+  - name: 📧 Email Support
+    url: mailto:support@careerbytecode.in
+    about: Reach the CBC team directly.
+  - name: 🎤 Verify Your Certificate
+    url: https://www.careerbytecode.in/verify/
+    about: Attended a CBC event? Verify and download your participation certificate.

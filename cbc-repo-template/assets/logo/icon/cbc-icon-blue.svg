@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="480" height="480">
+
+<g fill="none" stroke="#1E88E5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+  <!-- book outline: two pages meeting at spine -->
+  <path d="M120 78 C104 66 84 62 64 64 C56 64.6 50 70 50 78 L50 158 C50 165 55 170 62 170 C82 168 104 172 120 184"/>
+  <path d="M120 78 C136 66 156 62 176 64 C184 64.6 190 70 190 78 L190 158 C190 165 185 170 178 170 C158 168 136 172 120 184"/>
+  <line x1="120" y1="78" x2="120" y2="184"/>
+  <!-- left page lines -->
+  <path d="M68 92 C82 90 98 92 108 98" stroke-width="6"/>
+  <path d="M68 108 C82 106 98 108 108 114" stroke-width="6"/>
+  <path d="M68 124 C82 122 98 124 108 130" stroke-width="6"/>
+  <!-- right page lines -->
+  <path d="M172 92 C158 90 142 92 132 98" stroke-width="6"/>
+  <path d="M172 108 C158 106 142 108 132 114" stroke-width="6"/>
+</g>
+<!-- pencil over the right page, pointing to page -->
+<g stroke="#1E88E5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M150 150 L196 104"/>            <!-- pencil body -->
+  <path d="M196 104 L210 90"/>             <!-- pencil end -->
+  <path d="M150 150 L142 166 L158 158 Z" fill="#1E88E5" stroke-width="6"/> <!-- tip -->
+</g>
+</svg>
